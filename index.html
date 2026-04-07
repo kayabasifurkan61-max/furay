@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seninle başlayan en güzel hikaye... 8 Mart 2026'dan sonsuza.">
+    <title>Sonsuza Kadar | Seninle Başlayan Hikaye</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+    <!-- SECTION: ENTRANCE LOGIN GATE -->
+    <div id="login-gate">
+        <div class="login-box glass-card fade-in">
+            <h1 class="script-font entrance-title">Bizim Sırrımız...</h1>
+            <p>Hayatımın en güzel hikayesine girmek için anahtarı kullan.</p>
+            <div class="input-container">
+                <input type="password" id="entry-password" placeholder="Şifreyi buraya yaz...">
+                <button onclick="unlockSite()" class="btn-glow">Giriş Yap</button>
+            </div>
+            <div id="login-error" class="error-msg">Hmm, sanki bir şeyler yanlış... ❤️</div>
+        </div>
+    </div>
+
+    <!-- SECTION: DYNAMIC ISLAND MUSIC PLAYER -->
+    <div id="dynamic-island-container">
+        <div id="dynamic-island" class="glass-btn">
+            <!-- Compact View -->
+            <div class="compact-view">
+                <i class="fas fa-music"></i>
+                <div class="mini-waves">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+
+            <!-- Expanded View -->
+            <div class="expanded-view">
+                <div class="player-top">
+                    <div class="album-art">
+                        <img src="images/WhatsApp Image 2026-03-25 at 01.13.24.jpeg" alt="Album Art">
+                    </div>
+                    <div class="song-info">
+                        <span class="song-title">Seni Düşündüm...</span>
+                        <span class="artist-name">Her An Yanımda</span>
+                    </div>
+                    <div class="visualizer">
+                        <div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div>
+                    </div>
+                </div>
+                
+                <div class="progress-container">
+                    <span id="current-time">0:00</span>
+                    <div class="progress-bar">
+                        <div id="progress-fill"></div>
+                    </div>
+                    <span id="total-time">0:00</span>
+                </div>
+
+                <div class="player-controls">
+                    <button id="btn-prev"><i class="fas fa-backward-step"></i></button>
+                    <button id="player-play-pause"><i class="fas fa-pause"></i></button>
+                    <button id="btn-next"><i class="fas fa-forward-step"></i></button>
+                    <button id="btn-airplay"><i class="fas fa-tower-broadcast"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="seni-dusundum.m4a" type="audio/mpeg">
+    </audio>
+
+
+    <!-- SECTION 1: HERO -->
+    <section id="hero" class="fullscreen">
+        <video class="hero-video" autoplay loop muted playsinline>
+            <source src="senii-dusundumm.mp4" type="video/mp4">
+        </video>
+        <div class="hero-video-overlay"></div>
+        <div id="particles-js"></div>
+        <div class="hero-content">
+            <h1 class="fade-in script-font">Seninle başlayan en güzel hikaye...</h1>
+            <p class="fade-in delay-1">Her şey 26 Şubat 2026 günü başladı...</p>
+            <a href="#story" class="btn fade-in delay-2">Keşfet <i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- SECTION 2: OUR STORY (TIMELINE) -->
+    <section id="story" class="story-section">
+        <h2 class="section-title script-font">Hikayemiz</h2>
+        <div class="timeline">
+            <div class="timeline-line"></div>
+            <div class="timeline-item left" data-scroll>
+                <div class="timeline-node"></div>
+                <div class="timeline-content glass-card">
+                    <span class="date">26 Şubat 2026</span>
+                    <h3>Çıkma Teklifi</h3>
+                    <p>Her şey o gün kalbimin sana açılmasıyla başladı...</p>
+                </div>
+            </div>
+            <div class="timeline-item right" data-scroll>
+                <div class="timeline-node"></div>
+                <div class="timeline-content glass-card">
+                    <span class="date">3 Mart 2026</span>
+                    <h3>İlk Tanışma</h3>
+                    <p>Gözlerinin içinde kaybolduğum o ilk an.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: PHOTO GALLERY -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title script-font">Anılarımız</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-03-25 at 01.13.24.jpeg')">
+                    <img src="images/WhatsApp Image 2026-03-25 at 01.13.24.jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-03-25 at 01.13.241.jpeg')">
+                    <img src="images/WhatsApp Image 2026-03-25 at 01.13.241.jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-03-25 at 01.13.243.jpeg')">
+                    <img src="images/WhatsApp Image 2026-03-25 at 01.13.243.jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-03-25 at 01.13.244.jpeg')">
+                    <img src="images/WhatsApp Image 2026-03-25 at 01.13.244.jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-03-25 at 01.16.45.jpeg')">
+                    <img src="images/WhatsApp Image 2026-03-25 at 01.16.45.jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 11.23.55.jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 11.23.55.jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 11.23.55 (1).jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 11.23.55 (1).jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 11.23.55 (2).jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 11.23.55 (2).jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 11.23.55 (3).jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 11.23.55 (3).jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 11.23.55 (4).jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 11.23.55 (4).jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 11.23.56.jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 11.23.56.jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 11.23.56 (1).jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 11.23.56 (1).jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 11.23.56 (2).jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 11.23.56 (2).jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 13.51.36.jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 13.51.36.jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 13.51.36 (1).jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 13.51.36 (1).jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 13.51.36 (2).jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 13.51.36 (2).jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 13.51.36 (3).jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 13.51.36 (3).jpeg" alt="Memory">
+                </div>
+                <div class="gallery-item glass-card zoom-hover" data-scroll onclick="openLightbox('images/WhatsApp Image 2026-04-07 at 13.51.37.jpeg')">
+                    <img src="images/WhatsApp Image 2026-04-07 at 13.51.37.jpeg" alt="Memory">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Overlay -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-btn">&times;</span>
+        <img id="lightbox-img" src="" alt="Zoomed Memory">
+    </div>
+
+    <!-- SECTION 4: BİZİM HİKAYEMİZ (NARRATIVE) -->
+    <section id="our-story-narrative" class="narrative-section">
+        <div class="container">
+            <div class="narrative-chapter" data-scroll>
+                <h2 class="section-title script-font">Bizim Hikayemiz 💜</h2>
+                <p>Her şey bir gece başladı…</p>
+                <div class="date-highlight glass-card">26 Şubat 2026, 01:34</div>
+                <p>Herkes için sıradan bir andı belki, ama benim için bir dönüm noktasıydı.</p>
+                <p>Çünkü o an, kalbim ilk kez bu kadar net bir şekilde sana yöneldi.</p>
+            </div>
+
+            <div class="narrative-chapter" data-scroll>
+                <p>Belki o an her şey tam anlamıyla başlamadı… Ama içimde bir şey değişti.</p>
+                <p>Sanki seni bulmuş gibiydim, henüz tam tanımasam bile.</p>
+            </div>
+
+            <div class="narrative-chapter" data-scroll>
+                <div class="date-highlight glass-card">3 Mart 2026</div>
+                <h3>Seni gerçekten tanıdığım gün.</h3>
+                <p>Gözlerinin içindeki o samimiyet, gülüşündeki o sıcaklık…</p>
+                <p>Sanki hayatımın eksik parçası yerine oturmuş gibiydi.</p>
+            </div>
+
+            <div class="narrative-chapter" data-scroll>
+                <p>Seninle geçen her an, küçük ama değerli anılara dönüştü.</p>
+                <p>Bazen birlikte gülmek, bazen sadece konuşmak bile yetti.</p>
+            </div>
+
+            <div class="narrative-chapter theme-highlight" data-scroll>
+                <p>Senin en sevdiğin şeyleri öğrendikçe, seni daha çok sevdim.</p>
+                <h4 class="purple-black-text">Mor ve siyah gibi…</h4>
+                <p>Hem derin, hem güçlü, hem de farklı.</p>
+            </div>
+
+            <div class="narrative-chapter hobbies-grid" data-scroll>
+                <div class="hobby-item">
+                    <i class="fas fa-volleyball"></i>
+                    <p>Bir voleybol sahasında enerjin...</p>
+                </div>
+                <div class="hobby-item">
+                    <i class="fas fa-table-tennis-paddle-ball"></i>
+                    <p>Masa tenisinde o tatlı rekabetin...</p>
+                </div>
+                <div class="hobby-item">
+                    <i class="fas fa-map-location-dot"></i>
+                    <p>Ve gezmeyi sevdiğin o özgür ruhun…</p>
+                </div>
+                <p class="summary-text">Hepsi seni “sen” yapan en güzel detaylardı.</p>
+            </div>
+
+            <div class="narrative-chapter" data-scroll>
+                <h3>Ve sonra bazı anlar vardır...</h3>
+                <p>Bir şarkı gibi kalır içinde… Seninle ilgili düşündüğüm her şeyde o melodi çalıyor sanki:</p>
+                <blockquote class="quote-text">“Seni düşündüm…”</blockquote>
+                <p>Çünkü gerçekten… en olmadık anda bile aklıma gelen sensin.</p>
+            </div>
+
+            <div class="narrative-chapter final-vibe" data-scroll>
+                <p>Seninle hayat daha renkli, daha anlamlı, daha gerçek.</p>
+                <p>Şimdi geriye baktığımda şunu net görüyorum: İyi ki o gece cesaret ettim. İyi ki seni tanıdım.</p>
+                <h2 class="script-font purple-glow-text">İyi ki hayatımda sen varsın. 💜</h2>
+                <p class="footer-msg">Bu sadece bir başlangıç. Daha yazacağımız çok anı, yaşayacağımız çok güzel gün var. Ve ben… hepsini seninle yaşamak istiyorum.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: LOVE LETTER -->
+    <section id="letter" class="letter-section">
+        <div class="container">
+            <h2 class="section-title script-font">Sana Yazdım...</h2>
+            <div class="letter-content glass-card">
+                <div id="typewriter-text"></div>
+                <span class="cursor">|</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: LOVE COUNTER -->
+    <section id="counter" class="counter-section">
+        <div class="container">
+            <h2 class="section-title script-font">Seninle Geçen Zaman</h2>
+            <div class="counter-grid">
+                <div class="counter-item glass-card">
+                    <span id="days" class="glowing-text">00</span>
+                    <label>Gün</label>
+                </div>
+                <div class="counter-item glass-card">
+                    <span id="hours" class="glowing-text">00</span>
+                    <label>Saat</label>
+                </div>
+                <div class="counter-item glass-card">
+                    <span id="minutes" class="glowing-text">00</span>
+                    <label>Dakika</label>
+                </div>
+                <div class="counter-item glass-card">
+                    <span id="seconds" class="glowing-text">00</span>
+                    <label>Saniye</label>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: WHY I LOVE YOU -->
+    <section id="reasons" class="reasons-section">
+        <div class="container">
+            <h2 class="section-title script-font">Neden Sen?</h2>
+            <div class="reasons-grid">
+                <div class="reason-card glass-card" data-scroll>
+                    <i class="fas fa-heart"></i>
+                    <h3>Gülüşün</h3>
+                    <p>Dünyamı aydınlatan o eşsiz ışık.</p>
+                </div>
+                <div class="reason-card glass-card" data-scroll>
+                    <i class="fas fa-eye"></i>
+                    <h3>Bakışların</h3>
+                    <p>Her baktığında beni yeniden aşık eden o derinlik.</p>
+                </div>
+                <div class="reason-card glass-card" data-scroll>
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h3>Yanımda oluşun</h3>
+                    <p>En güvenli limanım, en huzurlu sığınağım.</p>
+                </div>
+                <div class="reason-card glass-card" data-scroll>
+                    <i class="fas fa-star"></i>
+                    <h3>Beni ben yapan halin</h3>
+                    <p>Seninleyken en gerçek ve en mutlu halimdeyim.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: SECRET MESSAGE -->
+    <section id="secret" class="secret-section">
+        <div class="container">
+            <div class="secret-lock glass-card" id="lock-container">
+                <h2 class="section-title script-font">Sadece Sana Özel</h2>
+                <p>Kalbimin anahtarı senin elinde...</p>
+                <div class="input-group">
+                    <input type="password" id="password-input" placeholder="Şifreyi gir...">
+                    <button onclick="checkPassword()" class="btn-small">Aç</button>
+                </div>
+            </div>
+            <div id="hidden-message" class="hidden-message glass-card" style="display: none;">
+                <h2 class="script-font">Gizli Not</h2>
+                <p>Sen hayatımın en güzel sürpriziydin. Bu dünyada en çok seni seviyorum. Her anımız bir mucize gibi. Sonsuzluğumuzun başlangıcına...</p>
+                <div class="heart-pulse">❤️</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9: POEM SECTION -->
+    <section id="poem" class="poem-section">
+        <div class="container">
+            <h2 class="section-title script-font">Senin İçin Yazdığım</h2>
+            <div class="poem-container glass-card fade-in">
+                <p>
+                    Geceye sığınmış bir yıldız gibi,<br>
+                    Gözlerinde buldum yönümü.<br>
+                    8 Mart'ın o büyülü serinliği,<br>
+                    Değiştirdi bütün ömrümü.<br><br>
+                    Seninle doğan her yeni güneş,<br>
+                    Kalbime vuran en sıcak his.<br>
+                    Biz birlikteyken her şey eşsiz,<br>
+                    Sonsuzluğa uzanan bir iz.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 10: PREMIUM FOOTER -->
+    <footer id="final" class="footer-section">
+        <div class="footer-container glass-card" data-scroll>
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2 class="script-font footer-logo">Sonsuza Kadar...</h2>
+                    <p class="footer-quote">“Seninle geçen her an, ömre bedel bir hatıra...”</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#story">Hikayemiz</a>
+                    <a href="#gallery">Anılarımız</a>
+                    <a href="#letter">Mektubum</a>
+                    <a href="#reasons">Neden Sen?</a>
+                </div>
+
+                <div class="footer-social">
+                    <div class="social-icon"><i class="fas fa-heart"></i></div>
+                    <div class="social-icon"><i class="fas fa-infinity"></i></div>
+                    <div class="social-icon"><i class="fas fa-star"></i></div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="divider"></div>
+                <p class="copyright">Bu site her saniyesi sevgiyle, senin için tasarlandı. ❤️</p>
+                <button class="scroll-top" onclick="window.scrollTo(0,0)"><i class="fas fa-chevron-up"></i></button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Particles.js for Hero Background -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
