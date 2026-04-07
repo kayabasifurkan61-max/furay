@@ -130,7 +130,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
     // 6. Typewriter Effect
-    const letterText = "Sevgilim,\n\nSeninle geçen her saniye, kalbimde yeni bir hikayenin başlangıcı oluyor. 8 Mart o eşsiz gece, hayatımın en büyük mucizesine kapı araladı. Bakışların, gülüşün, her halinle dünyamı güzelleştiriyorsun. Bu mektup sadece küçük bir başlangıç, ama sevgim sonsuzluğa kadar sürecek olan büyük bir okyanus gibi. İyi ki varsın, iyi ki biz olduk...\n\nSonsuza kadar seninle...";
+    const letterText = "Sevgilim,\n\nSeninle geçen her saniye, kalbimde yeni bir hikayenin başlangıcı oluyor. 3 Mart o eşsiz gece, hayatımın en büyük mucizesine kapı araladı. Bakışların, gülüşün, her halinle dünyamı güzelleştiriyorsun. Bu mektup sadece küçük bir başlangıç, ama sevgim sonsuzluğa kadar sürecek olan büyük bir okyanus gibi. İyi ki varsın, iyi ki biz olduk...\n\nSonsuza kadar seninle...";
     const typewriterElement = document.getElementById('typewriter-text');
     let i = 0;
 
